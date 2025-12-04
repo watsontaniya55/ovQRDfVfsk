@@ -1,0 +1,46 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print(random_list)
+
+# Create a dictionary with random keys and values
+random_dict = {random.choice(['a', 'b', 'c']): random.randint(1, 10) for _ in range(5)}
+
+# Print the dictionary
+print(random_dict)
+
+# Generate a random string
+random_string = ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(10))
+
+# Print the random string
+print(random_string)
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the shuffled list
+print(random_list)
+
+# Calculate the sum of the list
+sum_list = sum(random_list)
+
+# Print the sum
+print(sum_list)
+
+# Square each element in the list
+squared_list = [num**2 for num in random_list]
+
+# Print the squared list
+print(squared_list)
+
+# Check if all elements in the list are even
+all_even = all(num % 2 == 0 for num in random_list)
+
+# Print the result
+print(all_even)
